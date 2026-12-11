@@ -234,3 +234,11 @@ Sennrich, R., Haddow, B., & Birch, A. (2016). Neural machine translation of rare
 ## License
 
 This project is licensed under the **Apache 2.0 License**.
+
+## Funding
+
+<p align="center">
+  <img src="erc_eu_logo.png" width="320" alt="Funded by the European Union. European Research Council, established by the European Commission." />
+</p>
+
+This work has been supported by the ERC Advanced Grant project (101019327) “From Digital to Distant Diplomatics”.
